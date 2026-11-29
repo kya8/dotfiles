@@ -1,6 +1,7 @@
 return {
     "OXY2DEV/markview.nvim",
     lazy = false,
+    cond = not vim.g.vscode,
 
     opts = {
         preview = { enable = false },
