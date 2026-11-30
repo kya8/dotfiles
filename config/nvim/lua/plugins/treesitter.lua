@@ -12,7 +12,7 @@ return {
 
             ts.install({
                 'c', 'cpp', 'cmake', 'rust',
-                'lua', 'python', 'bash', 'zsh',
+                'lua', 'python', 'bash',
                 'json', 'yaml', 'toml', 'html', 'css',
                 'markdown', 'markdown_inline', 'typst',
                 'comment'
