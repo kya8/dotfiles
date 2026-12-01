@@ -256,6 +256,14 @@ echo "${leader_run} Linking configs in ${ubold}${blue}${config_dir}${reset}..."
 config_src=${dotfiles}/config
 [ -d "${config_src}" ] && link_dir "$config_src" "$config_dir"
 
+# run setup modules
+for module in ${dotfiles}/modules/*(N/) ; do
+  echo ${leader_run} Setup module ${bluei}${module:t}${reset}...
+  cd -- "$module"
+  [[ $dry = 0 ]] && source ./setup.zsh
+done
+cd "$dotfiles"
+
 do_cache_update
 
 echo "${leader} ${greeni}Setup done!${reset}"
