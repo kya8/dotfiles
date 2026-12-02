@@ -1,8 +1,9 @@
 [user]
-	name  = kya
-	email = kyadev@outlook.com
+    name  = kya
+    email = kyadev@outlook.com
+    signingkey = F564F54EAB19FA4F!
 [credential "https://github.com"]
-	username = kya8
+    username = kya8
 
 [alias]
     co = checkout
@@ -39,10 +40,14 @@
     date = iso
 
 [rebase]
-	autoSquash = true
+    autoSquash = true
 
 [status]
     showStash = true
      ; relativePaths = false
+
+[commit]
+    gpgsign = true
+
 
 # vim: ft=gitconfig
