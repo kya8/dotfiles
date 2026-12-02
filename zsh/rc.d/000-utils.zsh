@@ -63,11 +63,11 @@ print_vars() {
     local var
     for var in "$@" ; do
         if is_exported "$var" ; then
-            print -P "%B%F{green}${var}%f%b=${(P)var}"
+            echo "\033[1;32m${var}\033[0m=${(P)var}"
         elif [ $? -eq 1 ] ; then
-            print -P "%F{cyan}${var}%f=${(P)var}"
+            echo "\033[36m${var}\033[0m=${(P)var}"
         else
-            print -P "%B%F{red}${var}%f%b is not set"
+            echo "\033[1;31m${var}\033[0m is not set"
         fi
     done
 }
