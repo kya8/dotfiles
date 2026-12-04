@@ -9,25 +9,31 @@ return {
                 "s",
                 mode = { "n", "x", "o" },
                 function() require("flash").jump() end,
-                desc = "Flash"
+                desc = "Flash jump"
+            },
+            {
+                "gs",
+                mode = { "n", "x", "o" },
+                function() require("flash").jump({ jump = { pos = "end" } }) end,
+                desc = "Flash jump (end)"
             },
             {
                 "S",
                 mode = { "n", "x", "o" },
                 function() require("flash").treesitter() end,
-                desc = "Flash Treesitter"
+                desc = "Flash Treesitter (range)"
             },
             {
                 "r",
                 mode = { "o" },
                 function() require("flash").remote() end,
-                desc = "Remote Flash"
+                desc = "Flash remote"
             },
             {
                 "R",
                 mode = { "o" },
                 function() require("flash").treesitter_search() end,
-                desc = "Treesitter Search"
+                desc = "Flash Treesitter Search (range)"
             },
             {
                 "<c-s>",
