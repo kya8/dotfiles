@@ -12,7 +12,7 @@
     s  = status --short --branch
     ss = stash
     a  = add
-    sh = show
+    sh = show --show-signature
     br = branch
     b  = branch
     cm = commit
