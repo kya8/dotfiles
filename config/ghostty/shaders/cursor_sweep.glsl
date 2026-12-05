@@ -8,7 +8,7 @@ vec4 TRAIL_COLOR = vec4(sRGBToLinear(iCurrentCursorColor.rgb), iCurrentCursorCol
 //const float DURATION = 0.2; // in seconds
 const float DURATION = 0.15;
 const float TRAIL_LENGTH = 0.3;
-const float BLUR = 2.0; // blur size in pixels (for antialiasing)
+const float BLUR = 0.0; // blur size in pixels (for antialiasing)
 
 // --- CONSTANTS for easing functions ---
 const float PI = 3.14159265359;
