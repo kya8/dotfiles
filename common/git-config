@@ -1,7 +1,6 @@
 [user]
     name  = kya
     email = kyadev@outlook.com
-    signingkey = F564F54EAB19FA4F!
 [credential "https://github.com"]
     username = kya8
 
@@ -47,7 +46,7 @@
      ; relativePaths = false
 
 [commit]
-    gpgsign = true
+    ; gpgsign = true
 
 
 # vim: ft=gitconfig
