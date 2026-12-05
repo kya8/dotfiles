@@ -5,9 +5,14 @@ font-size = 13
 theme = Adwaita Dark
 macos-titlebar-style = tabs
 
+split-divider-color=004b92
+
 cursor-style = block
 cursor-style-blink = false
 shell-integration-features = no-cursor
+
+custom-shader = shaders/cursor_sweep.glsl
+custom-shader = shaders/ripple_cursor.glsl
 
 macos-option-as-alt = left
 
@@ -36,9 +41,4 @@ keybind = super+arrow_right=next_tab
 # bold+bright color for intense text
 bold-color=bright
 
-split-divider-color=004b92
-
 config-file = ?config.local
-
-
-# vim: ft=confini
