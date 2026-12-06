@@ -100,22 +100,13 @@ opt.sidescrolloff = 8
 
 opt.cursorline = true
 opt.cursorlineopt = "number"
---[[
-vim.api.nvim_create_autocmd("InsertEnter", {
-  pattern = "*",
-  callback = function()
-    vim.opt_local.cursorlineopt = "number"
-  end,
-})
-vim.api.nvim_create_autocmd("InsertLeave", {
-  pattern = "*",
-  callback = function()
-    vim.opt_local.cursorlineopt = "both"
-  end,
-})
 
-keymap.set('n', '<leader>c', '<cmd>set cursorline!<CR>')
---]]
+vim.keymap.set(
+    { "n", "i", "x" },
+    -- https://github.com/neovim/neovim/pull/29447
+    vim.fn.has("mac") == 1 and "<D-s>" or "<C-s>", "<Cmd>silent update<CR>",
+    { desc = "Save current buffer" }
+)
 
 end -- Not vscode-neovim
 
