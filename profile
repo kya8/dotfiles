@@ -28,12 +28,20 @@ export MBOX=$MAIL
 
 # Linux-specifics
 if [[ "$OSTYPE" == linux* ]]; then
+    if [[ -z $LS_COLORS ]] && hash dircolors &>/dev/null ; then
+        #echo "LS_COLORS not set. Using default value."
+        eval "$(TERM=xterm-256color COLORTERM=1 dircolors -b)"
+    fi
+
     export WINEDLLOVERRIDES=winemenubuilder.exe=d
 fi
 
 export LC_TIME=C.UTF-8
 export LC_COLLATE=C.UTF-8
-export LC_MEASUREMENT=C.UTF-8 #WTF is 100 Fahrenheit?!
+
+# WTF is 100 Fahrenheit?! 🦅🇺🇸
+export LC_MEASUREMENT=C.UTF-8
+# See also: https://github.com/linux-nvme/nvme-cli/issues/2456
 
 else
     echo "Warning: I'm being sourced by a non-login or unsupported shell. Skipping." >&2
