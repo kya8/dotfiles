@@ -29,7 +29,7 @@
     d  = diff
     ds = diff --staged
     sm = submodule
-    rv = rev-parse
+    rp = rev-parse
     wt = worktree
 
 [core]
