@@ -257,7 +257,9 @@ config_src=${dotfiles}/config
 
 # run setup modules
 for module in ${dotfiles}/modules/*(N/) ; do
-  echo ${leader_run} Setup module ${bluei}${module:t}${reset}...
+  module_name=${module:t}
+  module_dir=${module:a}
+  echo ${leader_run} Setup module ${bluei}${module_name}${reset}...
   cd -- "$module"
   [[ $dry = 0 ]] && source ./setup.zsh
 done

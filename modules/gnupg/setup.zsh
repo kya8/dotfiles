@@ -5,5 +5,5 @@
   fi
 
   local conf="gpg.conf"
-  my_link "${conf:a}" "${gpg_home}/${conf}"
+  my_link "${module_dir}/${conf}" "${gpg_home}/${conf}"
 }

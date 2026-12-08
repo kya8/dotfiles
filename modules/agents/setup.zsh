@@ -3,5 +3,5 @@
   [[ -d $codex_home ]] || return 0
 
   local file="AGENTS.md"
-  my_link "${file:a}" "${codex_home}/${file}"
+  my_link "${module_dir}/${file}" "${codex_home}/${file}"
 }
