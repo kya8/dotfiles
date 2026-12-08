@@ -48,5 +48,10 @@
 [commit]
     ; gpgsign = true
 
+[diff]
+    algorithm = histogram
+
+[color.diff]
+    meta = "normal #293c59"
 
 # vim: ft=gitconfig
