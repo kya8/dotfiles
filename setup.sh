@@ -248,7 +248,6 @@ link_dir() {
 
 #my_link "${dotfiles}/zsh" "${HOME}/.zsh"
 my_link "${dotfiles}/zsh/zshrc" "${HOME}/.zshrc"
-my_link "${dotfiles}/vimrc" "${HOME}/.vimrc"
 
 config_dir=${XDG_CONFIG_HOME:-${HOME}/.config}
 =mkdir -p "$config_dir"
