@@ -1,6 +1,7 @@
 [user]
     name  = kya
     email = kyadev@outlook.com
+    signingkey = 903CCD34CE57976F!
 [credential "https://github.com"]
     username = kya8
 
