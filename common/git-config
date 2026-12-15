@@ -21,10 +21,13 @@
     rb = rebase
     #re = reset
     rs = restore
+    rss = restore --staged
     mg = merge
     fe = fetch
     pl = pull
     ps = push
+    psf = push --follow-tags
+    psnf = push --no-follow-tags
     l  = log --oneline --graph
     ll = log --oneline --graph --all
     d  = diff
@@ -48,6 +51,9 @@
 
 [commit]
     ; gpgsign = true
+
+[push]
+    followTags = true
 
 [diff]
     algorithm = histogram
