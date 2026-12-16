@@ -149,11 +149,11 @@ else
   dotfiles=$(dirname -- "$0")
 fi
 
-echo "${leader} Using dotfiles repo: ${yg}${ubold}${dotfiles}${reset}"
+echo "${leader} Using dotfiles repo: ${yg}${ubold}${(D)dotfiles}${reset}"
 
 do_cache_update() {
   local -r cache="${dotfiles}/local/cache"
-  echo "${leader_run} Updating local cache file ${ubold}${cache}${reset}..."
+  echo "${leader_run} Updating local cache file ${ubold}${(D)cache}${reset}..."
   if [ "$dry" = 0 ]; then
     local -a cache_vars=(os_type os_id os_arch)
     # Additional cache vars. We might want to move these into modules
@@ -195,7 +195,7 @@ my_link() {
       color="$intense"
       id_entry="file:"
     fi
-    echo "${yellow}Skipping existing ${id_entry}${reset} ${color}$2${reset}"
+    echo "${yellow}Skipping existing ${id_entry}${reset} ${color}${(D)2}${reset}"
     return 0
   else
     if [ -d "$1" ]; then
@@ -204,9 +204,9 @@ my_link() {
       color="$default"
     fi
     if [ -e "$2" ]; then
-      echo "${header}${orangei}Overwriting link${reset} ${magentai}$2${default} -> ${color}$1${reset}"
+      echo "${header}${orangei}Overwriting link${reset} ${magentai}${(D)2}${default} -> ${color}${(D)1}${reset}"
     else
-      echo "${header}${green}Linking${reset} ${magentai}$2${default} -> ${color}$1${reset}"
+      echo "${header}${green}Linking${reset} ${magentai}${(D)2}${default} -> ${color}${(D)1}${reset}"
     fi
     if [ "$dry" = 0 ]; then
       =ln -sfn "$1" "$2"
@@ -251,7 +251,7 @@ my_link "${dotfiles}/zsh/zshrc" "${HOME}/.zshrc"
 
 config_dir=${XDG_CONFIG_HOME:-${HOME}/.config}
 =mkdir -p "$config_dir"
-echo "${leader_run} Linking configs in ${ubold}${blue}${config_dir}${reset}..."
+echo "${leader_run} Linking configs in ${ubold}${blue}${(D)config_dir}${reset}..."
 config_src=${dotfiles}/config
 [ -d "${config_src}" ] && link_dir "$config_src" "$config_dir"
 
