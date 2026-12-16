@@ -35,6 +35,7 @@
     sm = submodule
     rp = rev-parse
     wt = worktree
+    fr = filter-repo
 
 [core]
     pager = less -FRX
