@@ -26,8 +26,8 @@
     fe = fetch
     pl = pull
     ps = push
-    psf = push --follow-tags
-    psnf = push --no-follow-tags
+    psft = push --follow-tags
+    psnt = push --no-follow-tags
     l  = log --oneline --graph
     ll = log --oneline --graph --all
     d  = diff
@@ -54,7 +54,7 @@
     ; gpgsign = true
 
 [push]
-    followTags = true
+    followTags = false
 
 [diff]
     algorithm = histogram
