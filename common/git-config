@@ -36,6 +36,7 @@
     rp = rev-parse
     wt = worktree
     fr = filter-repo
+    dc = describe --always
 
 [core]
     pager = less -FRX
@@ -51,6 +52,8 @@
      ; relativePaths = false
 
 [commit]
+    ; gpgsign = true
+[tag]
     ; gpgsign = true
 
 [push]
