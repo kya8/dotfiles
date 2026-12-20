@@ -151,6 +151,11 @@ fi
 
 echo "${leader} Using dotfiles repo: ${yg}${ubold}${(D)dotfiles}${reset}"
 
+# Some configuration files hard-code ~/.dotfiles
+if [[ "${dotfiles:A}" != "${HOME}/.dotfiles" ]]; then
+  echo "${redi}Warning:${reset} dotfiles directory other than ~/.dotfiles is not supported!"
+fi
+
 do_cache_update() {
   local -r cache="${dotfiles}/local/cache"
   echo "${leader_run} Updating local cache file ${ubold}${(D)cache}${reset}..."
