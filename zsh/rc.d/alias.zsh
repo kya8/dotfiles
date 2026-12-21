@@ -26,6 +26,11 @@ fi
 
 has_cmd container && alias ct=container
 
+if has_cmd rc-service ; then
+  alias rsc=rc-service
+  alias rst=rc-status
+  alias rup=rc-update
+fi
 
 # ----------------------------------------------------------
 
