@@ -4,8 +4,9 @@ fi
 
 has_cmd sudo && alias sudo="sudo "
 
-if has_cmd git ; then
-    alias g=git
+if has_bin git ; then
+  alias git='TZ=UTC0 git'
+  alias g=git
 fi
 
 if [[ ${OSTYPE} == linux* ]] && has_cmd systemctl ; then

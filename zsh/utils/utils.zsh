@@ -18,6 +18,10 @@ has_cmds() {
     done
 }
 
+has_bin() {
+  (( $+commands[$1] ))
+}
+
 is_true() {
     case "$1" in
         [Yy]|Yes|yes|YES|True|"true"|TRUE|1) return 0 ;;
