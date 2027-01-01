@@ -37,3 +37,28 @@ fi
 
 alias md="mkdir -p"
 alias mv="mv -i"
+
+(( ${+aliases[ls]} )) || alias ls="ls --color=auto"
+alias l="ls -lh"
+alias ll="ls -Alh"
+alias lll="ls -alh"
+alias d="dirs -v"
+alias ...="cd ../.."
+# alias o="less -i"
+
+if [[ $OSTYPE == linux* ]]; then
+case "${XDG_CURRENT_DESKTOP}" in
+    *GNOME*)
+        alias o="gio open"
+        ;;
+    KDE*)
+        alias o=kde-open
+        ;;
+    *)
+        alias o=xdg-open
+        ;;
+esac
+elif [[ $OSTYPE == darwin* ]]; then
+alias o=open
+alias ov="open -R" # Reveal file in finder
+fi
