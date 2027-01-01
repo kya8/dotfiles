@@ -51,6 +51,8 @@
     showStash = true
      ; relativePaths = false
 
+[merge]
+    ff = only
 [commit]
     ; gpgsign = true
 [tag]
